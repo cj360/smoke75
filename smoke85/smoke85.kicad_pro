@@ -704,7 +704,7 @@
         "uuid": "4d291fcf-fdf2-46ba-aa57-60bc75f9cc32"
       }
     ],
-    "used_designators": "#PWR31-34,#PWR41-45,#PWR57-209,C22-100,LED12-90",
+    "used_designators": "#PWR15,#PWR18-29,#PWR31-36,#PWR41-45,#PWR57-209,BOOT1,C10,C22-105,F2,J2,LED12-90,R4-7,RST1,U4-6",
     "variants": []
   },
   "sheets": [
